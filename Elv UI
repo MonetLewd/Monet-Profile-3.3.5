@@ -14,14 +14,14 @@
             },
             ["font"] = "Expressway",
             ["fontOutline"] = "OUTLINE",
-            ["orientation"] = "HORIZONTAL",
-            ["textSize"] = 12,
             ["height"] = 15,
+            ["textSize"] = 12,
+            ["orientation"] = "HORIZONTAL",
         },
         ["reputation"] = {
             ["textFormat"] = "PERCENT",
-            ["height"] = 15,
             ["orientation"] = "HORIZONTAL",
+            ["height"] = 15,
             ["font"] = "Expressway",
             ["enable"] = true,
             ["width"] = 200,
@@ -40,11 +40,14 @@
         ["fontStyle"] = "NONE",
         ["watchFrameHeight"] = 400,
         ["minimap"] = {
-            ["size"] = 200,
+            ["size"] = 160,
             ["locationFont"] = "Expressway",
         },
         ["font"] = "Expressway",
         ["bottomPanel"] = false,
+        ["threat"] = {
+            ["enable"] = false,
+        },
         ["valuecolor"] = {
             ["a"] = 1,
             ["r"] = 0.57647058823529,
@@ -56,9 +59,7 @@
             ["fontSize"] = 13,
             ["fontOutline"] = "OUTLINE",
         },
-        ["threat"] = {
-            ["enable"] = false,
-        },
+        ["stickyFrames"] = 1,
         ["autoRoll"] = true,
     },
     ["enhanced"] = {
@@ -70,8 +71,8 @@
         },
         ["minimap"] = {
             ["buttonGrabber"] = {
-                ["buttonSpacing"] = -1,
                 ["mouseover"] = true,
+                ["buttonSpacing"] = -1,
             },
         },
         ["blizzard"] = {
@@ -91,21 +92,21 @@
         ["nameplates"] = {
             ["titleCache"] = true,
             ["guild"] = {
-                ["font"] = "Expressway",
+                ["fontSize"] = 13,
                 ["fontOutline"] = "NONE",
                 ["visibility"] = {
-                    ["raid"] = false,
-                    ["party"] = false,
                     ["arena"] = false,
+                    ["party"] = false,
+                    ["raid"] = false,
                     ["pvp"] = false,
                 },
-                ["fontSize"] = 13,
+                ["font"] = "Expressway",
             },
             ["chatBubbles"] = true,
             ["classCache"] = true,
             ["npc"] = {
-                ["fontSize"] = 13,
                 ["font"] = "Expressway",
+                ["fontSize"] = 13,
                 ["fontOutline"] = "NONE",
             },
         },
@@ -128,10 +129,13 @@
             ["desaturateCompanion"] = true,
             ["desaturateCharacter"] = true,
         },
+        ["loseControl"] = {
+            ["iconSize"] = 50,
+        },
         ["interruptTracker"] = {
             ["text"] = {
-                ["fontSize"] = 13,
                 ["font"] = "Expressway",
+                ["fontSize"] = 13,
             },
         },
         ["unitframe"] = {
@@ -165,53 +169,7 @@
         },
         ["bagWidth"] = 700,
     },
-    ["pz"] = {
-        ["nameplates"] = {
-            ["hdClient"] = {
-                ["hdNameplates"] = true,
-            },
-            ["tags"] = {
-                ["unit"] = {
-                    ["fontSize"] = 13,
-                    ["font"] = "Expressway",
-                },
-                ["displayTarget"] = {
-                    ["enable"] = true,
-                },
-                ["guid"] = {
-                    ["fontSize"] = 13,
-                    ["font"] = "Expressway",
-                },
-            },
-        },
-        ["unitframe"] = {
-            ["units"] = {
-                ["pet"] = {
-                    ["absorbPrediction"] = {
-                        ["enable"] = false,
-                    },
-                },
-            },
-        },
-        ["wratharmory"] = {
-            ["inspect"] = {
-                ["enchant"] = {
-                    ["qualityColor"] = true,
-                    ["fontSize"] = 11,
-                    ["font"] = "Expressway",
-                },
-            },
-            ["character"] = {
-                ["enchant"] = {
-                    ["font"] = "Expressway",
-                    ["qualityColor"] = true,
-                    ["fontSize"] = 11,
-                    ["xOffset"] = 2,
-                    ["yOffset"] = 0,
-                },
-            },
-        },
-    },
+    ["hideTutorial"] = 1,
     ["auras"] = {
         ["font"] = "Expressway",
         ["fontOutline"] = "OUTLINE",
@@ -235,9 +193,9 @@
         ["nameplateFont"] = "Expressway",
         ["fontOutline"] = "OUTLINE",
         ["unitframeFont"] = "Expressway",
-        ["nameplateFontSize"] = 13,
-        ["statusbar"] = "ElvUI Blank",
         ["fontSize"] = 13,
+        ["statusbar"] = "ElvUI Blank",
+        ["nameplateFontSize"] = 13,
     },
     ["layoutSet"] = "dpsCaster",
     ["movers"] = {
@@ -246,15 +204,15 @@
         ["ElvUF_PlayerCastbarMover"] = "BOTTOM,ElvUIParent,BOTTOM,0,243",
         ["ElvUF_RaidMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,4,238",
         ["LeftChatMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,4,4",
-        ["GMMover"] = "TOPLEFT,ElvUIParent,TOPLEFT,258,-4",
+        ["GMMover"] = "TOPLEFT,ElvUIParent,TOPLEFT,4,-4",
         ["BuffsMover"] = "TOPRIGHT,MMHolder,TOPLEFT,-7,-1",
         ["MirrorTimer3Mover"] = "TOP,MirrorTimer2,BOTTOM,0,0",
         ["LootFrameMover"] = "TOP,ElvUIParent,TOP,250,-502",
         ["ElvUF_RaidpetMover"] = "TOPLEFT,ElvUIParent,BOTTOMLEFT,4,737",
         ["ElvUF_FocusMover"] = "BOTTOM,ElvUIParent,BOTTOM,-325,500",
-        ["MicrobarMover"] = "TOPLEFT,ElvUIParent,TOPLEFT,4,-4",
+        ["MicrobarMover"] = "TOPLEFT,ElvUIParent,TOPLEFT,4,-85",
         ["UIErrorsFrameMover"] = "TOP,UIParent,TOP,0,-122",
-        ["VehicleSeatMover"] = "TOPLEFT,ElvUIParent,TOPLEFT,4,-4",
+        ["VehicleSeatMover"] = "TOPLEFT,ElvUIParent,TOPLEFT,4,-127",
         ["ExperienceBarMover"] = "TOP,ElvUIParent,TOP,0,-4",
         ["ElvTooltipMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,325",
         ["ElvUF_TargetTargetMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-615,310",
@@ -266,26 +224,26 @@
         ["ElvUIBankMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,4,4",
         ["ElvBar_Totem"] = "BOTTOM,ElvUIParent,BOTTOM,0,62",
         ["ElvAB_4"] = "BOTTOM,ElvUIParent,BOTTOM,265,4",
-        ["AlertFrameMover"] = "TOP,ElvUIParent,TOP,262,-564",
+        ["TimeManagerFrameMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,415",
         ["ElvUF_TargetMover"] = "BOTTOM,ElvUIParent,BOTTOM,270,350",
         ["ElvAB_3"] = "BOTTOM,ElvUIParent,BOTTOM,-265,4",
         ["ElvAB_5"] = "BOTTOM,ElvUIParent,BOTTOM,-92,57",
-        ["ReputationBarMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-208",
+        ["ElvUF_PlayerMover"] = "BOTTOM,ElvUIParent,BOTTOM,-270,350",
         ["TempEnchantMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-257",
-        ["ElvUIBagMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,4",
+        ["WatchFrameMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-223",
         ["ElvUF_PetMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,560,350",
         ["BNETMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-274",
         ["ShiftAB"] = "BOTTOM,ElvUIParent,BOTTOM,0,94",
         ["TotemBarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,485,4",
-        ["ArenaHeaderMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,383",
         ["ElvAB_6"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-316,258",
-        ["ElvUF_TargetCastbarMover"] = "BOTTOM,ElvUIParent,BOTTOM,270,330",
+        ["ElvUF_TargetCastbarMover"] = "BOTTOM,ElvUIParent,BOTTOM,270,396",
+        ["ArenaHeaderMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,383",
         ["ElvUF_TankMover"] = "TOPLEFT,ElvUIParent,BOTTOMLEFT,4,582",
         ["BossHeaderMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-30,415",
-        ["ElvUF_PlayerMover"] = "BOTTOM,ElvUIParent,BOTTOM,-270,350",
-        ["WatchFrameMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-223",
+        ["ElvUIBagMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,4",
+        ["ReputationBarMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-208",
         ["ElvUF_PartyMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,550,499",
-        ["TimeManagerFrameMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-4,415",
+        ["AlertFrameMover"] = "TOP,ElvUIParent,TOP,262,-564",
         ["DebuffsMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-212,-145",
         ["ElvUF_AssistMover"] = "TOPLEFT,ElvUIParent,BOTTOMLEFT,4,537",
     },
@@ -293,17 +251,17 @@
         ["fontSize"] = 13,
         ["healthBar"] = {
             ["height"] = 5,
-            ["font"] = "Expressway",
             ["fontSize"] = 13,
+            ["font"] = "Expressway",
             ["text"] = false,
         },
         ["headerFontSize"] = 13,
         ["textFontSize"] = 13,
         ["font"] = "Expressway",
-        ["guildRanks"] = false,
+        ["npcID"] = false,
         ["fontOutline"] = "OUTLINE",
         ["cursorAnchorType"] = "ANCHOR_CURSOR_RIGHT",
-        ["npcID"] = false,
+        ["guildRanks"] = false,
         ["playerTitles"] = false,
         ["smallTextFontSize"] = 13,
     },
@@ -315,36 +273,9 @@
     ["unitframe"] = {
         ["fontSize"] = 15,
         ["units"] = {
-            ["pet"] = {
-                ["debuffs"] = {
-                    ["anchorPoint"] = "TOPRIGHT",
-                },
-                ["portrait"] = {
-                    ["camDistanceScale"] = 2,
-                },
-                ["castbar"] = {
-                    ["enable"] = false,
-                    ["iconSize"] = 32,
-                    ["width"] = 270,
-                },
-                ["healPrediction"] = {
-                    ["enable"] = false,
-                },
-                ["width"] = 50,
-                ["infoPanel"] = {
-                    ["height"] = 14,
-                },
+            ["pettarget"] = {
                 ["health"] = {
                     ["frequentUpdates"] = true,
-                },
-                ["disableTargetGlow"] = false,
-                ["height"] = 30,
-                ["power"] = {
-                    ["text_format"] = "[powercolor]",
-                    ["height"] = 5,
-                },
-                ["name"] = {
-                    ["text_format"] = "Pet",
                 },
             },
             ["tank"] = {
@@ -379,11 +310,11 @@
                 },
                 ["disableMouseoverGlow"] = true,
                 ["width"] = 120,
-                ["health"] = {
-                    ["frequentUpdates"] = true,
-                },
                 ["name"] = {
                     ["text_format"] = "[name:medium]",
+                },
+                ["health"] = {
+                    ["frequentUpdates"] = true,
                 },
                 ["height"] = 30,
                 ["raidicon"] = {
@@ -397,27 +328,27 @@
                 ["debuffs"] = {
                     ["countFont"] = "Expressway",
                 },
+                ["power"] = {
+                    ["text_format"] = "",
+                },
+                ["width"] = 230,
                 ["castbar"] = {
                     ["enable"] = false,
                     ["width"] = 230,
                 },
-                ["width"] = 230,
                 ["health"] = {
                     ["frequentUpdates"] = true,
                     ["text_format"] = "[health:current-percent]",
-                },
-                ["name"] = {
-                    ["xOffset"] = -2,
-                    ["text_format"] = "[name:medium]",
-                    ["position"] = "RIGHT",
                 },
                 ["spacing"] = 20,
                 ["height"] = 60,
                 ["buffs"] = {
                     ["countFont"] = "Expressway",
                 },
-                ["power"] = {
-                    ["text_format"] = "",
+                ["name"] = {
+                    ["xOffset"] = -2,
+                    ["text_format"] = "[name:medium]",
+                    ["position"] = "RIGHT",
                 },
             },
             ["focustarget"] = {
@@ -425,9 +356,36 @@
                     ["frequentUpdates"] = true,
                 },
             },
-            ["pettarget"] = {
+            ["pet"] = {
+                ["debuffs"] = {
+                    ["anchorPoint"] = "TOPRIGHT",
+                },
+                ["portrait"] = {
+                    ["camDistanceScale"] = 2,
+                },
+                ["castbar"] = {
+                    ["enable"] = false,
+                    ["iconSize"] = 32,
+                    ["width"] = 270,
+                },
+                ["healPrediction"] = {
+                    ["enable"] = false,
+                },
+                ["width"] = 50,
+                ["infoPanel"] = {
+                    ["height"] = 14,
+                },
                 ["health"] = {
                     ["frequentUpdates"] = true,
+                },
+                ["disableTargetGlow"] = false,
+                ["height"] = 30,
+                ["power"] = {
+                    ["text_format"] = "[powercolor]",
+                    ["height"] = 5,
+                },
+                ["name"] = {
+                    ["text_format"] = "Pet",
                 },
             },
             ["target"] = {
@@ -438,9 +396,12 @@
                     ["anchorPoint"] = "TOPLEFT",
                     ["countFont"] = "Expressway",
                     ["enable"] = false,
-                    ["maxDuration"] = 0,
                     ["attachTo"] = "HEALTH",
+                    ["maxDuration"] = 0,
                     ["sizeOverride"] = 0,
+                },
+                ["aurabar"] = {
+                    ["enable"] = false,
                 },
                 ["fader"] = {
                     ["hover"] = true,
@@ -452,69 +413,48 @@
                     ["health"] = true,
                     ["playertarget"] = true,
                 },
-                ["aurabar"] = {
-                    ["enable"] = false,
-                },
                 ["customTexts"] = {
                     ["Target Health"] = {
                         ["attachTextTo"] = "Health",
-                        ["enable"] = true,
+                        ["xOffset"] = 2,
                         ["text_format"] = "[health:percent] - [health:current]",
                         ["yOffset"] = 0,
                         ["font"] = "Expressway",
                         ["justifyH"] = "LEFT",
                         ["fontOutline"] = "NONE",
-                        ["xOffset"] = 2,
+                        ["enable"] = true,
                         ["size"] = 15,
                     },
                     ["Target Power"] = {
                         ["attachTextTo"] = "Health",
-                        ["enable"] = false,
+                        ["xOffset"] = 0,
                         ["text_format"] = "[power:current]",
                         ["yOffset"] = -18,
                         ["font"] = "Expressway",
                         ["justifyH"] = "CENTER",
                         ["fontOutline"] = "NONE",
-                        ["xOffset"] = 0,
+                        ["enable"] = false,
                         ["size"] = 15,
                     },
                     ["Target Name"] = {
                         ["attachTextTo"] = "Health",
-                        ["enable"] = true,
+                        ["xOffset"] = -2,
                         ["text_format"] = "[name:medium]",
                         ["yOffset"] = 0,
                         ["font"] = "Expressway",
                         ["justifyH"] = "RIGHT",
                         ["fontOutline"] = "NONE",
-                        ["xOffset"] = -2,
+                        ["enable"] = true,
                         ["size"] = 15,
                     },
                 },
                 ["disableMouseoverGlow"] = true,
-                ["height"] = 40,
-                ["castbar"] = {
-                    ["enable"] = false,
-                    ["height"] = 30,
-                    ["insideInfoPanel"] = false,
-                },
-                ["name"] = {
-                    ["xOffset"] = 2,
-                    ["yOffset"] = 10,
-                    ["text_format"] = "",
-                    ["position"] = "LEFT",
-                },
+                ["orientation"] = "LEFT",
                 ["power"] = {
                     ["attachTextTo"] = "InfoPanel",
                     ["height"] = 5,
                     ["text_format"] = "",
                     ["xOffset"] = -2,
-                },
-                ["orientation"] = "LEFT",
-                ["buffs"] = {
-                    ["anchorPoint"] = "TOPLEFT",
-                    ["priority"] = "Blacklist,Personal,Dispellable",
-                    ["enable"] = false,
-                    ["countFont"] = "Expressway",
                 },
                 ["health"] = {
                     ["frequentUpdates"] = true,
@@ -522,6 +462,27 @@
                     ["xOffset"] = 2,
                     ["text_format"] = "",
                     ["yOffset"] = -5,
+                },
+                ["castbar"] = {
+                    ["height"] = 30,
+                    ["strataAndLevel"] = {
+                        ["useCustomStrata"] = true,
+                    },
+                    ["spark"] = false,
+                    ["insideInfoPanel"] = false,
+                },
+                ["height"] = 40,
+                ["buffs"] = {
+                    ["anchorPoint"] = "TOPLEFT",
+                    ["priority"] = "Blacklist,Personal,Dispellable",
+                    ["enable"] = false,
+                    ["countFont"] = "Expressway",
+                },
+                ["name"] = {
+                    ["xOffset"] = 2,
+                    ["yOffset"] = 10,
+                    ["text_format"] = "",
+                    ["position"] = "LEFT",
                 },
                 ["raidicon"] = {
                     ["size"] = 30,
@@ -538,20 +499,20 @@
                     ["enable"] = false,
                     ["height"] = 5,
                 },
-                ["health"] = {
-                    ["frequentUpdates"] = true,
-                    ["text_format"] = "[health:percent]",
-                },
                 ["width"] = 160,
                 ["castbar"] = {
                     ["latency"] = false,
                     ["width"] = 160,
                 },
-                ["height"] = 35,
                 ["name"] = {
                     ["text_format"] = "[name:short]",
                     ["position"] = "LEFT",
                 },
+                ["health"] = {
+                    ["frequentUpdates"] = true,
+                    ["text_format"] = "[health:percent]",
+                },
+                ["height"] = 35,
             },
             ["boss"] = {
                 ["debuffs"] = {
@@ -568,10 +529,9 @@
                     ["height"] = 15,
                     ["width"] = 230,
                 },
-                ["name"] = {
-                    ["xOffset"] = -2,
-                    ["text_format"] = "[name:medium]",
-                    ["position"] = "RIGHT",
+                ["health"] = {
+                    ["frequentUpdates"] = true,
+                    ["text_format"] = "[health:percent]",
                 },
                 ["width"] = 230,
                 ["infoPanel"] = {
@@ -580,9 +540,10 @@
                 ["power"] = {
                     ["text_format"] = "",
                 },
-                ["health"] = {
-                    ["frequentUpdates"] = true,
-                    ["text_format"] = "[health:percent]",
+                ["name"] = {
+                    ["xOffset"] = -2,
+                    ["text_format"] = "[name:medium]",
+                    ["position"] = "RIGHT",
                 },
                 ["spacing"] = 20,
                 ["height"] = 50,
@@ -592,10 +553,10 @@
                     ["xOffset"] = 2,
                     ["yOffset"] = 15,
                     ["maxDuration"] = 300,
-                    ["perrow"] = 2,
+                    ["countFontOutline"] = "NONE",
                     ["anchorPoint"] = "RIGHT",
                     ["sizeOverride"] = 30,
-                    ["countFontOutline"] = "NONE",
+                    ["perrow"] = 2,
                     ["numrows"] = 2,
                 },
                 ["portrait"] = {
@@ -622,10 +583,8 @@
                 },
             },
             ["assist"] = {
-                ["targetsGroup"] = {
-                    ["name"] = {
-                        ["text_format"] = "[name:medium]",
-                    },
+                ["debuffs"] = {
+                    ["countFont"] = "Expressway",
                 },
                 ["enable"] = false,
                 ["rdebuffs"] = {
@@ -639,8 +598,10 @@
                 ["buffs"] = {
                     ["countFont"] = "Expressway",
                 },
-                ["debuffs"] = {
-                    ["countFont"] = "Expressway",
+                ["targetsGroup"] = {
+                    ["name"] = {
+                        ["text_format"] = "[name:medium]",
+                    },
                 },
             },
             ["raid"] = {
@@ -700,15 +661,14 @@
                 ["aurabar"] = {
                     ["enable"] = false,
                 },
+                ["castbar"] = {
+                    ["insideInfoPanel"] = false,
+                    ["enable"] = false,
+                    ["height"] = 40,
+                },
                 ["classbar"] = {
                     ["enable"] = false,
                     ["height"] = 14,
-                },
-                ["power"] = {
-                    ["attachTextTo"] = "InfoPanel",
-                    ["enable"] = false,
-                    ["text_format"] = "",
-                    ["height"] = 22,
                 },
                 ["disableMouseoverGlow"] = true,
                 ["RestIcon"] = {
@@ -720,10 +680,11 @@
                     ["frequentUpdates"] = true,
                     ["position"] = "RIGHT",
                 },
-                ["castbar"] = {
-                    ["insideInfoPanel"] = false,
+                ["power"] = {
+                    ["attachTextTo"] = "InfoPanel",
                     ["enable"] = false,
-                    ["height"] = 40,
+                    ["text_format"] = "",
+                    ["height"] = 22,
                 },
                 ["height"] = 40,
                 ["buffs"] = {
@@ -763,12 +724,13 @@
             },
         },
         ["smoothbars"] = true,
-        ["font"] = "Expressway",
+        ["statusbar"] = "Clean",
         ["colors"] = {
             ["colorhealthbyvalue"] = false,
             ["healthclass"] = true,
             ["useDeadBackdrop"] = true,
             ["castClassColor"] = true,
+            ["castReactionColor"] = true,
             ["auraBarBuff"] = {
                 ["r"] = 0.58,
                 ["g"] = 0.51,
@@ -778,6 +740,11 @@
                 ["b"] = 0.090196078431373,
                 ["g"] = 0.090196078431373,
                 ["r"] = 0.090196078431373,
+            },
+            ["castbar_backdrop"] = {
+                ["b"] = 0.18823529411765,
+                ["g"] = 0.18823529411765,
+                ["r"] = 0.18823529411765,
             },
             ["customcastbarbackdrop"] = true,
             ["health"] = {
@@ -790,15 +757,10 @@
                 ["g"] = 0.24705882352941,
                 ["b"] = 0.24705882352941,
             },
-            ["castbar_backdrop"] = {
-                ["b"] = 0.18823529411765,
-                ["g"] = 0.18823529411765,
-                ["r"] = 0.18823529411765,
-            },
         },
         ["fontOutline"] = "NONE",
         ["thinBorders"] = true,
-        ["statusbar"] = "Clean",
+        ["font"] = "Expressway",
         ["cooldown"] = {
             ["fonts"] = {
                 ["fontSize"] = 17,
@@ -808,20 +770,18 @@
         },
     },
     ["datatexts"] = {
-        ["minimapPanels"] = false,
-        ["font"] = "Expressway",
-        ["minimapBottom"] = true,
+        ["minimapTop"] = true,
         ["fontSize"] = 13,
-        ["leftChatPanel"] = false,
+        ["minimapBottom"] = true,
         ["panels"] = {
-            ["BottomMiniPanel"] = "Time",
+            ["BottomMiniPanel"] = "System",
             ["RightMiniPanel"] = "",
             ["RightChatDataPanel"] = {
                 ["right"] = "",
                 ["left"] = "",
                 ["middle"] = "",
             },
-            ["BottomRightMiniPanel"] = "Time",
+            ["TopMiniPanel"] = "Time",
             ["LeftMiniPanel"] = "",
             ["LeftChatDataPanel"] = {
                 ["right"] = "",
@@ -829,22 +789,25 @@
                 ["middle"] = "",
             },
         },
+        ["font"] = "Expressway",
+        ["leftChatPanel"] = false,
+        ["minimapPanels"] = false,
         ["rightChatPanel"] = false,
     },
     ["actionbar"] = {
         ["bar3"] = {
             ["mouseover"] = true,
-            ["buttonsize"] = 30,
+            ["backdropSpacing"] = 0,
             ["buttons"] = 12,
             ["buttonspacing"] = -1,
             ["showGrid"] = false,
-            ["backdropSpacing"] = 0,
+            ["buttonsize"] = 30,
             ["visibility"] = "[vehicleui] hide; show",
         },
         ["bar6"] = {
             ["buttonspacing"] = -1,
-            ["visibility"] = "[vehicleui] hide; show",
             ["buttonsize"] = 30,
+            ["visibility"] = "[vehicleui] hide; show",
         },
         ["equippedItemColor"] = {
             ["r"] = 0.34509803921569,
@@ -855,10 +818,10 @@
         ["fontOutline"] = "OUTLINE",
         ["bar2"] = {
             ["enabled"] = true,
-            ["backdropSpacing"] = 0,
-            ["buttonspacing"] = -1,
-            ["buttonsize"] = 30,
             ["visibility"] = "[vehicleui] hide; show",
+            ["buttonspacing"] = -1,
+            ["backdropSpacing"] = 0,
+            ["buttonsize"] = 30,
         },
         ["bar1"] = {
             ["buttonspacing"] = -1,
@@ -866,8 +829,8 @@
         },
         ["bar4"] = {
             ["buttonspacing"] = -1,
-            ["mouseover"] = true,
             ["backdrop"] = false,
+            ["mouseover"] = true,
             ["buttonsize"] = 30,
             ["visibility"] = "[vehicleui] hide; show",
             ["buttonsPerRow"] = 6,
@@ -894,8 +857,8 @@
         ["font"] = "Expressway",
         ["stanceBar"] = {
             ["buttonspacing"] = -1,
-            ["backdropSpacing"] = 0,
             ["buttonsize"] = 30,
+            ["backdropSpacing"] = 0,
         },
         ["barPet"] = {
             ["buttonspacing"] = -1,
@@ -910,8 +873,8 @@
             ["badScale"] = 1,
             ["goodScale"] = 1,
         },
-        ["smoothbars"] = true,
-        ["nonTargetTransparency"] = 1,
+        ["statusbar"] = "ElvUI Blank",
+        ["nonTargetTransparency"] = 0.7,
         ["fontSize"] = 13,
         ["units"] = {
             ["FRIENDLY_PLAYER"] = {
@@ -943,15 +906,15 @@
                     ["font"] = "Expressway",
                     ["fontOutline"] = "NONE",
                 },
-                ["buffs"] = {
-                    ["durationFont"] = "Expressway",
-                    ["countFont"] = "Expressway",
-                    ["enable"] = false,
-                },
                 ["level"] = {
-                    ["fontSize"] = 13,
                     ["font"] = "Expressway",
+                    ["fontSize"] = 13,
                     ["fontOutline"] = "NONE",
+                },
+                ["buffs"] = {
+                    ["enable"] = false,
+                    ["countFont"] = "Expressway",
+                    ["durationFont"] = "Expressway",
                 },
             },
             ["TARGET"] = {
@@ -985,21 +948,21 @@
                     },
                     ["width"] = 120,
                 },
-                ["level"] = {
+                ["buffs"] = {
                     ["enable"] = false,
-                    ["fontSize"] = 13,
-                    ["font"] = "Expressway",
-                    ["fontOutline"] = "NONE",
+                    ["countFont"] = "Expressway",
+                    ["durationFont"] = "Expressway",
                 },
                 ["name"] = {
                     ["fontSize"] = 13,
                     ["font"] = "Expressway",
                     ["fontOutline"] = "NONE",
                 },
-                ["buffs"] = {
-                    ["durationFont"] = "Expressway",
-                    ["countFont"] = "Expressway",
+                ["level"] = {
                     ["enable"] = false,
+                    ["fontSize"] = 13,
+                    ["font"] = "Expressway",
+                    ["fontOutline"] = "NONE",
                 },
             },
             ["ENEMY_PLAYER"] = {
@@ -1010,43 +973,55 @@
                     ["fontOutline"] = "NONE",
                 },
                 ["debuffs"] = {
-                    ["attachTo"] = "FRAME",
                     ["countFont"] = "Expressway",
+                    ["xOffset"] = 2,
+                    ["countYOffset"] = 5,
+                    ["yOffset"] = 2,
+                    ["attachTo"] = "FRAME",
+                    ["countXOffset"] = 0,
+                    ["countPosition"] = "TOP",
+                    ["perrow"] = 7,
                     ["durationFont"] = "Expressway",
+                    ["filters"] = {
+                        ["priority"] = "Blacklist,Personal,CCDebuffs",
+                    },
                     ["size"] = 20,
-                    ["yOffset"] = 20,
                 },
                 ["name"] = {
+                    ["abbrev"] = true,
+                    ["font"] = "Expressway",
                     ["fontOutline"] = "NONE",
                     ["fontSize"] = 13,
-                    ["font"] = "Expressway",
                     ["yOffset"] = -13,
                 },
                 ["castbar"] = {
                     ["fontSize"] = 13,
-                    ["height"] = 13,
                     ["fontOutline"] = "NONE",
                     ["iconSize"] = 30,
                     ["textPosition"] = "ONBAR",
+                    ["height"] = 13,
                     ["font"] = "Expressway",
-                    ["width"] = 120,
                 },
                 ["buffs"] = {
-                    ["durationFont"] = "Expressway",
-                    ["countFont"] = "Expressway",
                     ["enable"] = false,
+                    ["countFont"] = "Expressway",
+                    ["durationFont"] = "Expressway",
+                    ["filters"] = {
+                        ["maxDuration"] = 0,
+                        ["priority"] = "Blacklist,blockNoDuration,PlayerBuffs,TurtleBuffs",
+                    },
                 },
                 ["health"] = {
                     ["height"] = 15,
                     ["text"] = {
                         ["font"] = "Expressway",
+                        ["position"] = "TOPRIGHT",
                         ["fontOutline"] = "NONE",
                         ["enable"] = true,
-                        ["position"] = "TOPRIGHT",
+                        ["format"] = "PERCENT",
                         ["fontSize"] = 13,
                         ["yOffset"] = -13,
                     },
-                    ["width"] = 120,
                 },
             },
             ["ENEMY_NPC"] = {
@@ -1064,11 +1039,18 @@
                 },
                 ["castbar"] = {
                     ["fontSize"] = 13,
+                    ["yOffset"] = -1,
+                    ["iconPosition"] = "LEFT",
+                    ["font"] = "Expressway",
                     ["fontOutline"] = "NONE",
                     ["iconSize"] = 30,
                     ["textPosition"] = "ONBAR",
+                    ["iconOffsetX"] = -2,
                     ["height"] = 13,
-                    ["font"] = "Expressway",
+                },
+                ["raidTargetIndicator"] = {
+                    ["size"] = 25,
+                    ["position"] = "RIGHT",
                 },
                 ["eliteIcon"] = {
                     ["enable"] = true,
@@ -1079,6 +1061,17 @@
                     ["fontOutline"] = "NONE",
                     ["fontSize"] = 13,
                     ["yOffset"] = -13,
+                },
+                ["level"] = {
+                    ["enable"] = false,
+                    ["fontSize"] = 13,
+                    ["font"] = "Expressway",
+                    ["fontOutline"] = "NONE",
+                },
+                ["buffs"] = {
+                    ["enable"] = false,
+                    ["countFont"] = "Expressway",
+                    ["durationFont"] = "Expressway",
                 },
                 ["health"] = {
                     ["height"] = 15,
@@ -1092,28 +1085,18 @@
                         ["yOffset"] = -13,
                     },
                 },
-                ["level"] = {
-                    ["enable"] = false,
-                    ["fontSize"] = 13,
-                    ["font"] = "Expressway",
-                    ["fontOutline"] = "NONE",
-                },
-                ["buffs"] = {
-                    ["durationFont"] = "Expressway",
-                    ["countFont"] = "Expressway",
-                    ["enable"] = false,
-                },
             },
         },
         ["font"] = "Expressway",
-        ["statusbar"] = "ElvUI Blank",
+        ["smoothbars"] = true,
         ["colors"] = {
+            ["castbarDesaturate"] = false,
             ["threat"] = {
                 ["goodTransition"] = {
                     ["a"] = 1,
                     ["b"] = 0.85490196078431,
-                    ["g"] = 0.70980392156863,
-                    ["r"] = 0.41176470588235,
+                    ["g"] = 0.50588235294118,
+                    ["r"] = 0.2,
                 },
                 ["goodColor"] = {
                     ["a"] = 1,
@@ -1123,10 +1106,10 @@
                 },
             },
         },
-        ["fontOutline"] = "NONE",
         ["clickThrough"] = {
             ["friendly"] = true,
         },
+        ["fontOutline"] = "NONE",
         ["targetScale"] = 1,
         ["cooldown"] = {
             ["fonts"] = {
@@ -1136,7 +1119,53 @@
             },
         },
     },
-    ["hideTutorial"] = 1,
+    ["pz"] = {
+        ["nameplates"] = {
+            ["hdClient"] = {
+                ["hdNameplates"] = true,
+            },
+            ["tags"] = {
+                ["guid"] = {
+                    ["font"] = "Expressway",
+                    ["fontSize"] = 13,
+                },
+                ["displayTarget"] = {
+                    ["enable"] = true,
+                },
+                ["unit"] = {
+                    ["font"] = "Expressway",
+                    ["fontSize"] = 13,
+                },
+            },
+        },
+        ["unitframe"] = {
+            ["units"] = {
+                ["pet"] = {
+                    ["absorbPrediction"] = {
+                        ["enable"] = false,
+                    },
+                },
+            },
+        },
+        ["wratharmory"] = {
+            ["character"] = {
+                ["enchant"] = {
+                    ["fontSize"] = 11,
+                    ["xOffset"] = 2,
+                    ["font"] = "Expressway",
+                    ["qualityColor"] = true,
+                    ["yOffset"] = 0,
+                },
+            },
+            ["inspect"] = {
+                ["enchant"] = {
+                    ["qualityColor"] = true,
+                    ["fontSize"] = 11,
+                    ["font"] = "Expressway",
+                },
+            },
+        },
+    },
     ["cooldown"] = {
         ["fonts"] = {
             ["fontSize"] = 13,
@@ -1144,9 +1173,10 @@
         },
     },
     ["chat"] = {
+        ["useCustomTimeColor"] = false,
         ["fontSize"] = 13,
         ["emotionIcons"] = false,
-        ["tabFont"] = "Expressway",
+        ["timeStampFormat"] = "%H:%M",
         ["tabFontSize"] = 13,
         ["tabSelectorColor"] = {
             ["r"] = 1,
@@ -1156,7 +1186,8 @@
         ["fontOutline"] = "OUTLINE",
         ["panelBackdrop"] = "HIDEBOTH",
         ["tabSelector"] = "BOX",
-        ["panelColorConverted"] = true,
+        ["lockPositions"] = false,
+        ["inactivityTimer"] = 10,
         ["tabSelectedTextEnabled"] = true,
         ["panelColor"] = {
             ["a"] = 0.80000001192093,
@@ -1164,12 +1195,11 @@
             ["g"] = 0.058823529411765,
             ["b"] = 0.058823529411765,
         },
-        ["timeStampFormat"] = "%H:%M",
+        ["tabFont"] = "Expressway",
         ["panelHeight"] = 230,
         ["font"] = "Expressway",
         ["editBoxPosition"] = "ABOVE_CHAT",
-        ["fadeTabsNoBackdrop"] = false,
-        ["lockPositions"] = false,
+        ["panelColorConverted"] = true,
         ["tapFontSize"] = 12,
         ["panelWidth"] = 450,
     },
